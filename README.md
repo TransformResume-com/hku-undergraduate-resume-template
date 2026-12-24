@@ -10,6 +10,14 @@
 
 A one-page resume for university undergraduates applying for internships, summer jobs and graduate programmes. Centered name and contact, underlined section titles, and bold entries with dates on the right, set in a clean Calibri-style sans.
 
+## Who this is for
+
+Students and graduates of HKU Undergraduate (HKU) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+HKU Undergraduate resume template, HKU Undergraduate resume, HKU Undergraduate CV, HKU resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
